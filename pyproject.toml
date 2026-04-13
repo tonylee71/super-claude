@@ -57,7 +57,7 @@ full = [
 ]
 # Development dependencies
 dev = [
-    "ruff>=0.1.0",
+    "ruff>=0.15.10",
 ]
 # Test dependencies
 test = [
